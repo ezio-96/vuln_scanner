@@ -18,7 +18,8 @@ A lightweight Windows desktop tool that lists the applications installed on a ma
 Scanning runs in a background thread, so the interface stays responsive. If the GUI cannot start, a console mode runs the same scan.
 
 ## Screenshots
-
+![Scan tab](screenshots/scan-tab.png)
+![Results tab](screenshots/result-tab.png)
 
 
 ## Requirements
