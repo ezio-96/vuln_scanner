@@ -19,7 +19,7 @@ Scanning runs in a background thread, so the interface stays responsive. If the 
 
 ## Screenshots
 
-_Add screenshots here (scan tab, results tab, analytics tab)._
+
 
 ## Requirements
 
