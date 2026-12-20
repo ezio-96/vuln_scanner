@@ -1,0 +1,14 @@
+{
+  "Example Application": {
+    "latest_version": "2.5.0",
+    "cve_count": 3,
+    "highest_score": 7.5,
+    "source": "example"
+  },
+  "Another Example Tool": {
+    "latest_version": "10.1.4",
+    "cve_count": 0,
+    "highest_score": null,
+    "source": "example"
+  }
+}
