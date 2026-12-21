@@ -37,7 +37,7 @@ DEFAULT_CHART_PIE = OUTPUT_DIR / "risk_distribution.png"
 DEFAULT_CHART_BAR = OUTPUT_DIR / "risk_counts.png"
 DEFAULT_CHART_COVERAGE = OUTPUT_DIR / "system_coverage.png"
 
-DEFAULT_GITHUB_FEED_URL = "https://raw.githubusercontent.com/zeph096/vuln-db/main/reference_db.json"
+DEFAULT_GITHUB_FEED_URL = "https://raw.githubusercontent.com/ezio-96/vuln-db/main/reference_db.json"
 NVD_API_URL = "https://services.nvd.nist.gov/rest/json/cves/2.0"
 
 IGNORE_KEYWORDS = [
